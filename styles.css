@@ -1,0 +1,60 @@
+.cavalo{
+    color: rgb(108, 0, 170);
+    background:black;
+    margin: 0 px;
+    font-family: "Story Script", sans-serif;
+    margin-bottom: 100px;
+}
+header{
+    border-bottom: solid 3 px rgb(223, 199, 64);
+    padding: 20 px;
+    font-size: 35 px;
+    color:rgb(211, 190, 73)
+}
+
+.bentivi {
+    background: rgb(15, 6, 20);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-boi{
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+h1{
+    font-size: 40px;
+}
+
+
+p{
+    font-size: 20px;
+}
+
+img{
+    height: 270;
+}
+
+.gato{
+    display:flex;
+    overflow-x:auto;
+    gap: 20px;
+}
+
+.dora-aventureira{
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 50px;
+}
+
+.gato img{
+opacity: 0.5;
+}
+
+.gato img:hover{
+opacity: 10;
+border: solid rgb(108, 0, 170);
+}
